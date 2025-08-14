@@ -1,0 +1,278 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="row">
+        <!-- Filtres -->
+        <div class="col-md-3">
+            <div class="card shadow-sm border-0 rounded-3">
+                <div class="card-header bg-gray border-bottom-0">
+                    <h5 class="card-title mb-0 fw-semibold">Système de filtres</h5>
+                </div>
+                <div class="card-body p-4">
+                    <!-- Recherche -->
+                    <div class="mb-4">
+                        <div class="input-group">
+                            <span class="input-group-text bg-white border-0">
+                                <i class="fas fa-search"></i>
+                            </span>
+                            <input type="text" class="form-control border-0 rounded-end" 
+                                   id="searchInput" placeholder="Rechercher un animal...">
+                        </div>
+                    </div>
+            
+                    <!-- Type -->
+                    <div class="mb-4">
+                        <label class="form-label d-flex align-items-center">
+                            <i class="fas fa-tags me-2"></i>
+                            <span class="fw-semibold">Type</span>
+                        </label>
+                        <div class="input-group">
+                            <span class="input-group-text bg-white border-0">
+                                <i class="fas fa-filter"></i>
+                            </span>
+                            <select class="form-select border-start-0 rounded-end" id="typeFilter">
+                                <option value="">Tous les types</option>
+                                {% for type in animal_types %}
+                                <option value="{{ type }}">
+                                    {{ type }}
+                                </option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Liste des animaux -->
+        <div class="col-md-9">
+            <div class="card">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h5 class="card-title mb-0">
+                            Liste des espèces
+                            <span id="resultsCount" class="ms-2"></span>
+                        </h5>
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-sm btn-outline-primary" id="selectAll">
+                                <i class="fas fa-check me-1"></i> Sélectionner tout
+                            </button>
+                            <button type="button" class="btn btn-sm btn-outline-primary" id="clearSelection">
+                                <i class="fas fa-times me-1"></i> Désélectionner
+                            </button>
+                            <span id="selectionBadge" class="badge bg-primary ms-2" style="display: none;"></span>
+                        </div>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="selectAllCheckbox">
+                                        </div>
+                                    </th>
+                                    <th>Nom</th>
+                                    <th>Ordre</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="animalsTableBody">
+                                {% for animal in animals %}
+                                <tr data-types="{{ animal.types|join:',' }}" data-family="{{ animal.famille }}">
+                                    <td>
+                                        <div class="form-check">
+                                            <input class="form-check-input animal-checkbox" type="checkbox" 
+                                                   id="animal{{ forloop.counter }}">
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <h6 class="mb-1"><a href="#">{{ animal.nom }}</a></h6>
+                                        <small class="text-muted">{{ animal.nom_scientifique }}</small>
+                                    </td>
+                                    <td>
+                                        <div class="d-flex flex-wrap gap-1">
+                                            {% for type in animal.types %}
+                                            <span class="badge bg-primary bg-opacity-10 text-primary">{{ type }}</span>
+                                            {% endfor %}
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="btn-group">
+                                            <button type="button" class="btn btn-sm btn-outline-primary" 
+                                                onclick="window.location.href='{% url 'detail' animal.nom %}'">
+                                                <i class="fas fa-info-circle me-1"></i> Détails
+                                            </button>
+                                            <button type="button" class="btn btn-sm btn-outline-success" 
+                                                onclick="window.location.href='#'">
+                                                <i class="fas fa-sitemap me-1"></i> Relations
+                                            </button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                        <!-- Ajoutez ceci après votre tableau d'animaux -->
+<div class="d-flex justify-content-center mt-4">
+    <nav aria-label="Pagination">
+        <ul class="pagination">
+            {% if animals.has_previous %}
+                <li class="page-item">
+                    <a class="page-link" href="?page=1" aria-label="Première">
+                        <span aria-hidden="true">&laquo;&laquo;</span>
+                    </a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="?page={{ animals.previous_page_number }}" aria-label="Précédent">
+                        <span aria-hidden="true">&laquo;</span>
+                    </a>
+                </li>
+            {% endif %}
+
+            <li class="page-item active">
+                <span class="page-link">
+                    Page {{ animals.number }} sur {{ animals.paginator.num_pages }}
+                </span>
+            </li>
+
+            {% if animals.has_next %}
+                <li class="page-item">
+                    <a class="page-link" href="?page={{ animals.next_page_number }}" aria-label="Suivant">
+                        <span aria-hidden="true">&raquo;</span>
+                    </a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="?page={{ animals.paginator.num_pages }}" aria-label="Dernière">
+                        <span aria-hidden="true">&raquo;&raquo;</span>
+                    </a>
+                </li>
+            {% endif %}
+        </ul>
+    </nav>
+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+    /* Style général */
+    .card {
+        border: none;
+        box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important;
+    }
+    
+    /* Style des badges */
+    .badge {
+        padding: 0.5rem 1rem;
+        font-size: 0.875rem;
+    }
+    
+    /* Style des tableaux */
+    .table {
+        border-radius: 0.5rem;
+        overflow: hidden;
+    }
+    .table th {
+        background-color: #f8f9fa;
+        font-weight: 600;
+    }
+    
+    /* Style des filtres */
+    .card-header {
+        background-color: #f8f9fa;
+        border-bottom: 1px solid #e9ecef;
+    }
+    
+    /* Style des boutons */
+    .btn-group {
+        gap: 0.5rem;
+    }
+    .btn {
+        padding: 0.375rem 0.75rem;
+    }
+    
+    /* Style des liens */
+    a {
+        color: #0d6efd;
+        text-decoration: none;
+    }
+    a:hover {
+        color: #0a58ca;
+        text-decoration: underline;
+    }
+</style>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    // Gestion des filtres
+    const searchInput = document.getElementById('searchInput');
+    const typeFilter = document.getElementById('typeFilter');
+    const familyFilter = document.getElementById('familyFilter');
+    const animalsTableBody = document.getElementById('animalsTableBody');
+    const resultsCount = document.getElementById('resultsCount');
+    const selectionBadge = document.getElementById('selectionBadge');
+
+    function filterAnimals() {
+        const searchTerm = searchInput.value.toLowerCase();
+        const selectedType = typeFilter.value.toLowerCase();
+        const selectedFamily = familyFilter.value.toLowerCase();
+
+        const rows = animalsTableBody.getElementsByTagName('tr');
+        let count = 0;
+        Array.from(rows).forEach(row => {
+            const nom = row.cells[1].textContent.toLowerCase();
+            const types = row.getAttribute('data-types').toLowerCase();
+            const family = row.getAttribute('data-family').toLowerCase();
+
+            const matchesSearch = searchTerm === '' || nom.includes(searchTerm);
+            const matchesType = selectedType === '' || types.includes(selectedType);
+            const matchesFamily = selectedFamily === '' || family.includes(selectedFamily);
+
+            row.style.display = matchesSearch && matchesType && matchesFamily ? '' : 'none';
+            if (row.style.display !== 'none') {
+                count++;
+            }
+        });
+        resultsCount.textContent = ` (${count})`;
+    }
+
+    // Événements
+    searchInput.addEventListener('input', filterAnimals);
+    typeFilter.addEventListener('change', filterAnimals);
+    familyFilter.addEventListener('change', filterAnimals);
+
+    // Gestion de la sélection multiple
+    const selectAllCheckbox = document.getElementById('selectAllCheckbox');
+    const selectAllBtn = document.getElementById('selectAll');
+    const clearSelectionBtn = document.getElementById('clearSelection');
+
+    function toggleAllSelection(checked) {
+        const checkboxes = document.querySelectorAll('input[type="checkbox"]:not(#selectAllCheckbox)');
+        checkboxes.forEach(cb => cb.checked = checked);
+        updateSelectionBadge();
+    }
+
+    function updateSelectionBadge() {
+        const checkboxes = document.querySelectorAll('input[type="checkbox"]:not(#selectAllCheckbox)');
+        const selectedCount = Array.from(checkboxes).filter(cb => cb.checked).length;
+        if (selectedCount > 0) {
+            selectionBadge.style.display = '';
+            selectionBadge.textContent = `Sélectionné (${selectedCount})`;
+        } else {
+            selectionBadge.style.display = 'none';
+        }
+    }
+
+    selectAllCheckbox.addEventListener('change', () => toggleAllSelection(selectAllCheckbox.checked));
+    selectAllBtn.addEventListener('click', () => toggleAllSelection(true));
+    clearSelectionBtn.addEventListener('click', () => toggleAllSelection(false));
+    document.querySelectorAll('input[type="checkbox"]:not(#selectAllCheckbox)').forEach(cb => cb.addEventListener('change', updateSelectionBadge));
+</script>
+{% endblock %}

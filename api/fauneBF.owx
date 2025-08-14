@@ -1,0 +1,3648 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.exemple.org/faune-burkina-faso"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.exemple.org/faune-burkina-faso"
+     versionIRI="http://www.exemple.org/faune-burkina-faso/1.0">
+    <Prefix name="" IRI="http://www.semanticweb.org/mrcoulibaly/ontologies/2025/5/untitled-ontology-15/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#AireProtegee"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Amphibien"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Animal"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Famille"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Habitat"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Insecte"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LocaliteGeo"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Mammifere"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MilieuAquatique"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MilieuTerrestre"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Oiseau"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Poisson"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RegimeAlimentaire"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Reptile"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ZoneEcologique"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#aRegime"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#appartientAFamille"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#setrouveA"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#vitDans"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#description"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#latitude"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#longitude"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#nomLocal"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#nomScientifique"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#nom_commun"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#poids"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#regimeAlimentaire"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#superficie"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#taille"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#AbeilleAfricaine"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Accipitridae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#AigleMartial"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#AigleRavisseur"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Alcedinidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#AlestesBaremoze"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Anatidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Ardeidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Babouin"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#BlatteAmericaine"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Bovidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Bubale"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Bucerotidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Buffle"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#BuffonKob"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#CalaoABecRouge"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Cameleon"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Canidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Capitaine"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Carnivore"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Cercopithecidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Characidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#CharanconRicicole"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ChoucadorALongueQueueChanteuse"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Cichlidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#CircaeteJeanLeBlanc"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#CisticoleChanteuse"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Cisticolidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Columbidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Crapeau"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Criquet"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#CriquetPelerin"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Crocodylidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Damalisque"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DeuxBales"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Elephant"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Elephantidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#EtenduEau"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Felidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Foret"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#FourmiChampignon"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#FourmiVolante"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Galagidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Gecko"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Girafe"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Granivore"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Guepard"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#GuepierEcarlate"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#GymnarchusNiloticus"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Herbivore"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#HeronCendre"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#HeterotisNiloticus"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Hippopotame"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Hippotrague"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#HirondelleRustique"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Hirundinidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Hoplobatrachus_occipitalis"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#HydrocynusForskahlii"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Hyene"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Hystricidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#IbisSacre"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Ichthyophage"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Insectivore"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#JacanaAPoitrineDoree"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Jacanidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Leopard"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#LibelluleRouge"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Lion"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Lycaon"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ManteReligieuse"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MareAuxHippopotames"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MartinChasseur"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Mecistops_cataphractus"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Meropidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MormyrusRume"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MoucheTseTse"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Muridae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Muscicapa_striata"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Musophagidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Mycteria_ibis"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Omnivore"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#PapillonDanaide"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#PapillonPieride"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ParcArly"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ParcNationalBam"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ParcW"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Phacochere"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Phrynobatrachus_francisci"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Phrynomantis_microps"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#PoissonChatAfricain"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#PorcEpic"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Pycnonotus_barbatus"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Python_royal"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Rat"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SauterelleSabulicole"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Savane"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Scolopacidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Sturnidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Suidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Sylviidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SynodontisSchall"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TermiteReine"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Threskiornithidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TilapiaDuNil"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TilapiaZillii"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TourterelleMaillee"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Varan"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Varanidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ZoneShahelienne"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ZoneSoudanienne"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ZoneSoudanoSahelienne"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#crocodile_etroit"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#python_seba"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#singe_rouge"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#singe_vert"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#steppe"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#vipere_heurtante"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Libellulidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Curculionidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Pyrgomorphidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Arapaimidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Apidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Latidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Mochokidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Pieridae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Gymnarchidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Mormyridae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#CoursDeau"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Glossinidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Formicidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Termitidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Blattidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Clariidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Acrididae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Alestidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Mantidae"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Nymphalidae"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#AireProtegee"/>
+        <Class IRI="#LocaliteGeo"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Amphibien"/>
+        <Class IRI="#Animal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Insecte"/>
+        <Class IRI="#Animal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Mammifere"/>
+        <Class IRI="#Animal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MilieuAquatique"/>
+        <Class IRI="#Habitat"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MilieuTerrestre"/>
+        <Class IRI="#Habitat"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Oiseau"/>
+        <Class IRI="#Animal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Poisson"/>
+        <Class IRI="#Animal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Reptile"/>
+        <Class IRI="#Animal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ZoneEcologique"/>
+        <Class IRI="#LocaliteGeo"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="#Insecte"/>
+        <NamedIndividual IRI="#AbeilleAfricaine"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Accipitridae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Acrididae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Oiseau"/>
+        <NamedIndividual IRI="#AigleMartial"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Oiseau"/>
+        <NamedIndividual IRI="#AigleRavisseur"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Alcedinidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Poisson"/>
+        <NamedIndividual IRI="#AlestesBaremoze"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Alestidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Anatidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Apidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Arapaimidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Ardeidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mammifere"/>
+        <NamedIndividual IRI="#Babouin"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Insecte"/>
+        <NamedIndividual IRI="#BlatteAmericaine"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Blattidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Bovidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mammifere"/>
+        <NamedIndividual IRI="#Bubale"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Bucerotidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mammifere"/>
+        <NamedIndividual IRI="#Buffle"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mammifere"/>
+        <NamedIndividual IRI="#BuffonKob"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Oiseau"/>
+        <NamedIndividual IRI="#CalaoABecRouge"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Canidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Poisson"/>
+        <NamedIndividual IRI="#Capitaine"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#RegimeAlimentaire"/>
+        <NamedIndividual IRI="#Carnivore"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Cercopithecidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Characidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Insecte"/>
+        <NamedIndividual IRI="#CharanconRicicole"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Oiseau"/>
+        <NamedIndividual IRI="#ChoucadorALongueQueueChanteuse"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Cichlidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Oiseau"/>
+        <NamedIndividual IRI="#CircaeteJeanLeBlanc"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Oiseau"/>
+        <NamedIndividual IRI="#CisticoleChanteuse"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Cisticolidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Clariidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Columbidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#MilieuAquatique"/>
+        <NamedIndividual IRI="#CoursDeau"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Amphibien"/>
+        <NamedIndividual IRI="#Crapeau"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Insecte"/>
+        <NamedIndividual IRI="#Criquet"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Insecte"/>
+        <NamedIndividual IRI="#CriquetPelerin"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Reptile"/>
+        <NamedIndividual IRI="#Crocodylidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Curculionidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mammifere"/>
+        <NamedIndividual IRI="#Elephant"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Elephantidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#MilieuAquatique"/>
+        <NamedIndividual IRI="#EtenduEau"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Felidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#MilieuTerrestre"/>
+        <NamedIndividual IRI="#Foret"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Formicidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Insecte"/>
+        <NamedIndividual IRI="#FourmiChampignon"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Insecte"/>
+        <NamedIndividual IRI="#FourmiVolante"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Galagidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mammifere"/>
+        <NamedIndividual IRI="#Girafe"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Glossinidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#RegimeAlimentaire"/>
+        <NamedIndividual IRI="#Granivore"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mammifere"/>
+        <NamedIndividual IRI="#Guepard"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Oiseau"/>
+        <NamedIndividual IRI="#GuepierEcarlate"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Gymnarchidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Poisson"/>
+        <NamedIndividual IRI="#GymnarchusNiloticus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#RegimeAlimentaire"/>
+        <NamedIndividual IRI="#Herbivore"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Oiseau"/>
+        <NamedIndividual IRI="#HeronCendre"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Poisson"/>
+        <NamedIndividual IRI="#HeterotisNiloticus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mammifere"/>
+        <NamedIndividual IRI="#Hippopotame"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Oiseau"/>
+        <NamedIndividual IRI="#HirondelleRustique"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Hirundinidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Amphibien"/>
+        <NamedIndividual IRI="#Hoplobatrachus_occipitalis"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Poisson"/>
+        <NamedIndividual IRI="#HydrocynusForskahlii"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mammifere"/>
+        <NamedIndividual IRI="#Hyene"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Hystricidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Oiseau"/>
+        <NamedIndividual IRI="#IbisSacre"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#RegimeAlimentaire"/>
+        <NamedIndividual IRI="#Ichthyophage"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#RegimeAlimentaire"/>
+        <NamedIndividual IRI="#Insectivore"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Oiseau"/>
+        <NamedIndividual IRI="#JacanaAPoitrineDoree"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Jacanidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Latidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Insecte"/>
+        <NamedIndividual IRI="#LibelluleRouge"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Libellulidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mammifere"/>
+        <NamedIndividual IRI="#Lion"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mammifere"/>
+        <NamedIndividual IRI="#Lycaon"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Insecte"/>
+        <NamedIndividual IRI="#ManteReligieuse"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Mantidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AireProtegee"/>
+        <NamedIndividual IRI="#MareAuxHippopotames"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Oiseau"/>
+        <NamedIndividual IRI="#MartinChasseur"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Reptile"/>
+        <NamedIndividual IRI="#Mecistops_cataphractus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Meropidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Mochokidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Mormyridae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Poisson"/>
+        <NamedIndividual IRI="#MormyrusRume"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Insecte"/>
+        <NamedIndividual IRI="#MoucheTseTse"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Muridae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Oiseau"/>
+        <NamedIndividual IRI="#Muscicapa_striata"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Musophagidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Nymphalidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#RegimeAlimentaire"/>
+        <NamedIndividual IRI="#Omnivore"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Insecte"/>
+        <NamedIndividual IRI="#PapillonDanaide"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Insecte"/>
+        <NamedIndividual IRI="#PapillonPieride"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AireProtegee"/>
+        <NamedIndividual IRI="#ParcArly"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AireProtegee"/>
+        <NamedIndividual IRI="#ParcNationalBam"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AireProtegee"/>
+        <NamedIndividual IRI="#ParcW"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mammifere"/>
+        <NamedIndividual IRI="#Phacochere"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Amphibien"/>
+        <NamedIndividual IRI="#Phrynobatrachus_francisci"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Amphibien"/>
+        <NamedIndividual IRI="#Phrynomantis_microps"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Pieridae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Poisson"/>
+        <NamedIndividual IRI="#PoissonChatAfricain"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Oiseau"/>
+        <NamedIndividual IRI="#Pycnonotus_barbatus"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Pyrgomorphidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Reptile"/>
+        <NamedIndividual IRI="#Python_royal"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mammifere"/>
+        <NamedIndividual IRI="#Rat"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Insecte"/>
+        <NamedIndividual IRI="#SauterelleSabulicole"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#MilieuTerrestre"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Scolopacidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Sturnidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Suidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Sylviidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Poisson"/>
+        <NamedIndividual IRI="#SynodontisSchall"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Insecte"/>
+        <NamedIndividual IRI="#TermiteReine"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Termitidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Threskiornithidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Poisson"/>
+        <NamedIndividual IRI="#TilapiaDuNil"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Poisson"/>
+        <NamedIndividual IRI="#TilapiaZillii"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Oiseau"/>
+        <NamedIndividual IRI="#TourterelleMaillee"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Reptile"/>
+        <NamedIndividual IRI="#Varan"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Famille"/>
+        <NamedIndividual IRI="#Varanidae"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ZoneEcologique"/>
+        <NamedIndividual IRI="#ZoneShahelienne"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ZoneEcologique"/>
+        <NamedIndividual IRI="#ZoneSoudanienne"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ZoneEcologique"/>
+        <NamedIndividual IRI="#ZoneSoudanoSahelienne"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Reptile"/>
+        <NamedIndividual IRI="#crocodile_etroit"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mammifere"/>
+        <NamedIndividual IRI="#python_seba"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mammifere"/>
+        <NamedIndividual IRI="#singe_rouge"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Mammifere"/>
+        <NamedIndividual IRI="#singe_vert"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#MilieuTerrestre"/>
+        <NamedIndividual IRI="#steppe"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#AbeilleAfricaine"/>
+        <NamedIndividual IRI="#Apidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#AigleMartial"/>
+        <NamedIndividual IRI="#Carnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#AigleMartial"/>
+        <NamedIndividual IRI="#Accipitridae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#AigleMartial"/>
+        <NamedIndividual IRI="#ZoneSoudanienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#AigleMartial"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#AigleRavisseur"/>
+        <NamedIndividual IRI="#Carnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#AigleRavisseur"/>
+        <NamedIndividual IRI="#Accipitridae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#AigleRavisseur"/>
+        <NamedIndividual IRI="#ZoneSoudanienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#AigleRavisseur"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#AlestesBaremoze"/>
+        <NamedIndividual IRI="#Alestidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#AlestesBaremoze"/>
+        <NamedIndividual IRI="#CoursDeau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#AlestesBaremoze"/>
+        <NamedIndividual IRI="#EtenduEau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Babouin"/>
+        <NamedIndividual IRI="#Omnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#Babouin"/>
+        <NamedIndividual IRI="#Cercopithecidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Babouin"/>
+        <NamedIndividual IRI="#ParcArly"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Babouin"/>
+        <NamedIndividual IRI="#ZoneSoudanoSahelienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Babouin"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#BlatteAmericaine"/>
+        <NamedIndividual IRI="#Blattidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Bubale"/>
+        <NamedIndividual IRI="#Herbivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#Bubale"/>
+        <NamedIndividual IRI="#Bovidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Bubale"/>
+        <NamedIndividual IRI="#ParcArly"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Bubale"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Buffle"/>
+        <NamedIndividual IRI="#Herbivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#Buffle"/>
+        <NamedIndividual IRI="#Bovidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Buffle"/>
+        <NamedIndividual IRI="#ParcArly"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Buffle"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#BuffonKob"/>
+        <NamedIndividual IRI="#Herbivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#BuffonKob"/>
+        <NamedIndividual IRI="#Bovidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#BuffonKob"/>
+        <NamedIndividual IRI="#ParcArly"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#BuffonKob"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#CalaoABecRouge"/>
+        <NamedIndividual IRI="#Omnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#CalaoABecRouge"/>
+        <NamedIndividual IRI="#Bucerotidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#CalaoABecRouge"/>
+        <NamedIndividual IRI="#ZoneSoudanoSahelienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#CalaoABecRouge"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Cameleon"/>
+        <NamedIndividual IRI="#Insectivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Cameleon"/>
+        <NamedIndividual IRI="#ZoneSoudanienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Cameleon"/>
+        <NamedIndividual IRI="#Foret"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#Capitaine"/>
+        <NamedIndividual IRI="#Latidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Capitaine"/>
+        <NamedIndividual IRI="#CoursDeau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Capitaine"/>
+        <NamedIndividual IRI="#EtenduEau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#CharanconRicicole"/>
+        <NamedIndividual IRI="#Curculionidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#ChoucadorALongueQueueChanteuse"/>
+        <NamedIndividual IRI="#Omnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#ChoucadorALongueQueueChanteuse"/>
+        <NamedIndividual IRI="#Sturnidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#ChoucadorALongueQueueChanteuse"/>
+        <NamedIndividual IRI="#ZoneSoudanoSahelienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#CircaeteJeanLeBlanc"/>
+        <NamedIndividual IRI="#Carnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#CircaeteJeanLeBlanc"/>
+        <NamedIndividual IRI="#Accipitridae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#CircaeteJeanLeBlanc"/>
+        <NamedIndividual IRI="#ZoneSoudanienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#CircaeteJeanLeBlanc"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#CisticoleChanteuse"/>
+        <NamedIndividual IRI="#Insectivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#CisticoleChanteuse"/>
+        <NamedIndividual IRI="#Cisticolidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#CisticoleChanteuse"/>
+        <NamedIndividual IRI="#ZoneSoudanoSahelienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#CisticoleChanteuse"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Crapeau"/>
+        <NamedIndividual IRI="#Insectivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Crapeau"/>
+        <NamedIndividual IRI="#ZoneSoudanienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Crapeau"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Criquet"/>
+        <NamedIndividual IRI="#Herbivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#CriquetPelerin"/>
+        <NamedIndividual IRI="#Acrididae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#CriquetPelerin"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Damalisque"/>
+        <NamedIndividual IRI="#Herbivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Damalisque"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Damalisque"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Elephant"/>
+        <NamedIndividual IRI="#Herbivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#Elephant"/>
+        <NamedIndividual IRI="#Elephantidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Elephant"/>
+        <NamedIndividual IRI="#ParcW"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#FourmiChampignon"/>
+        <NamedIndividual IRI="#Termitidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#FourmiChampignon"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#FourmiVolante"/>
+        <NamedIndividual IRI="#Formicidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#FourmiVolante"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Gecko"/>
+        <NamedIndividual IRI="#Insectivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Gecko"/>
+        <NamedIndividual IRI="#ZoneSoudanienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Gecko"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Girafe"/>
+        <NamedIndividual IRI="#Herbivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Girafe"/>
+        <NamedIndividual IRI="#ZoneSoudanoSahelienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Girafe"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Guepard"/>
+        <NamedIndividual IRI="#Carnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#Guepard"/>
+        <NamedIndividual IRI="#Felidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Guepard"/>
+        <NamedIndividual IRI="#ParcArly"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Guepard"/>
+        <NamedIndividual IRI="#ZoneSoudanoSahelienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Guepard"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#GuepierEcarlate"/>
+        <NamedIndividual IRI="#Insectivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#GuepierEcarlate"/>
+        <NamedIndividual IRI="#Meropidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#GuepierEcarlate"/>
+        <NamedIndividual IRI="#ZoneSoudanoSahelienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#GuepierEcarlate"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#GymnarchusNiloticus"/>
+        <NamedIndividual IRI="#Gymnarchidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#GymnarchusNiloticus"/>
+        <NamedIndividual IRI="#CoursDeau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#GymnarchusNiloticus"/>
+        <NamedIndividual IRI="#EtenduEau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#HeronCendre"/>
+        <NamedIndividual IRI="#Ardeidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#HeronCendre"/>
+        <NamedIndividual IRI="#ZoneSoudanienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#HeterotisNiloticus"/>
+        <NamedIndividual IRI="#Arapaimidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#HeterotisNiloticus"/>
+        <NamedIndividual IRI="#CoursDeau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#HeterotisNiloticus"/>
+        <NamedIndividual IRI="#EtenduEau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Hippopotame"/>
+        <NamedIndividual IRI="#Omnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Hippopotame"/>
+        <NamedIndividual IRI="#MareAuxHippopotames"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Hippopotame"/>
+        <NamedIndividual IRI="#ParcW"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Hippotrague"/>
+        <NamedIndividual IRI="#Herbivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#Hippotrague"/>
+        <NamedIndividual IRI="#Bovidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Hippotrague"/>
+        <NamedIndividual IRI="#ParcW"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#HirondelleRustique"/>
+        <NamedIndividual IRI="#Insectivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#HirondelleRustique"/>
+        <NamedIndividual IRI="#Hirundinidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#HirondelleRustique"/>
+        <NamedIndividual IRI="#ZoneSoudanoSahelienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Hoplobatrachus_occipitalis"/>
+        <NamedIndividual IRI="#MareAuxHippopotames"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#HydrocynusForskahlii"/>
+        <NamedIndividual IRI="#Alestidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#HydrocynusForskahlii"/>
+        <NamedIndividual IRI="#CoursDeau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#HydrocynusForskahlii"/>
+        <NamedIndividual IRI="#EtenduEau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Hyene"/>
+        <NamedIndividual IRI="#Carnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#Hyene"/>
+        <NamedIndividual IRI="#Canidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Hyene"/>
+        <NamedIndividual IRI="#ParcW"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Hyene"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#IbisSacre"/>
+        <NamedIndividual IRI="#Omnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#IbisSacre"/>
+        <NamedIndividual IRI="#Threskiornithidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#IbisSacre"/>
+        <NamedIndividual IRI="#ZoneSoudanienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#IbisSacre"/>
+        <NamedIndividual IRI="#Foret"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#JacanaAPoitrineDoree"/>
+        <NamedIndividual IRI="#Insectivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#JacanaAPoitrineDoree"/>
+        <NamedIndividual IRI="#Jacanidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#JacanaAPoitrineDoree"/>
+        <NamedIndividual IRI="#ZoneSoudanienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Leopard"/>
+        <NamedIndividual IRI="#Carnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#Leopard"/>
+        <NamedIndividual IRI="#Felidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Leopard"/>
+        <NamedIndividual IRI="#ParcArly"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Leopard"/>
+        <NamedIndividual IRI="#ParcW"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#LibelluleRouge"/>
+        <NamedIndividual IRI="#Libellulidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#LibelluleRouge"/>
+        <NamedIndividual IRI="#EtenduEau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Lion"/>
+        <NamedIndividual IRI="#Carnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#Lion"/>
+        <NamedIndividual IRI="#Felidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Lion"/>
+        <NamedIndividual IRI="#ParcArly"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Lion"/>
+        <NamedIndividual IRI="#ParcW"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Lion"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Lycaon"/>
+        <NamedIndividual IRI="#Carnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#Lycaon"/>
+        <NamedIndividual IRI="#Canidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Lycaon"/>
+        <NamedIndividual IRI="#ParcW"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Lycaon"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#ManteReligieuse"/>
+        <NamedIndividual IRI="#Mantidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#MartinChasseur"/>
+        <NamedIndividual IRI="#Carnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#MartinChasseur"/>
+        <NamedIndividual IRI="#Alcedinidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#MartinChasseur"/>
+        <NamedIndividual IRI="#ZoneSoudanoSahelienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#MartinChasseur"/>
+        <NamedIndividual IRI="#Foret"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#MartinChasseur"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#MormyrusRume"/>
+        <NamedIndividual IRI="#Mormyridae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#MormyrusRume"/>
+        <NamedIndividual IRI="#CoursDeau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#MormyrusRume"/>
+        <NamedIndividual IRI="#EtenduEau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#MoucheTseTse"/>
+        <NamedIndividual IRI="#Glossinidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Muscicapa_striata"/>
+        <NamedIndividual IRI="#Granivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Muscicapa_striata"/>
+        <NamedIndividual IRI="#Foret"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#PapillonDanaide"/>
+        <NamedIndividual IRI="#Nymphalidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#PapillonDanaide"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#PapillonPieride"/>
+        <NamedIndividual IRI="#Pieridae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#PapillonPieride"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Phacochere"/>
+        <NamedIndividual IRI="#Omnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#Phacochere"/>
+        <NamedIndividual IRI="#Suidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Phacochere"/>
+        <NamedIndividual IRI="#ParcW"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Phacochere"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Phrynobatrachus_francisci"/>
+        <NamedIndividual IRI="#MareAuxHippopotames"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#PoissonChatAfricain"/>
+        <NamedIndividual IRI="#Clariidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#PoissonChatAfricain"/>
+        <NamedIndividual IRI="#CoursDeau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#PoissonChatAfricain"/>
+        <NamedIndividual IRI="#EtenduEau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#PorcEpic"/>
+        <NamedIndividual IRI="#Omnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#PorcEpic"/>
+        <NamedIndividual IRI="#Hystricidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#PorcEpic"/>
+        <NamedIndividual IRI="#ParcW"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Pycnonotus_barbatus"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Python_royal"/>
+        <NamedIndividual IRI="#Carnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Python_royal"/>
+        <NamedIndividual IRI="#Foret"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Python_royal"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#Rat"/>
+        <NamedIndividual IRI="#Muridae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Rat"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#SauterelleSabulicole"/>
+        <NamedIndividual IRI="#Pyrgomorphidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#SauterelleSabulicole"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#SynodontisSchall"/>
+        <NamedIndividual IRI="#Mochokidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#SynodontisSchall"/>
+        <NamedIndividual IRI="#CoursDeau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#SynodontisSchall"/>
+        <NamedIndividual IRI="#EtenduEau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#TermiteReine"/>
+        <NamedIndividual IRI="#Termitidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#TilapiaDuNil"/>
+        <NamedIndividual IRI="#Cichlidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#TilapiaDuNil"/>
+        <NamedIndividual IRI="#CoursDeau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#TilapiaDuNil"/>
+        <NamedIndividual IRI="#EtenduEau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#TilapiaZillii"/>
+        <NamedIndividual IRI="#Cichlidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#TilapiaZillii"/>
+        <NamedIndividual IRI="#CoursDeau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#TilapiaZillii"/>
+        <NamedIndividual IRI="#EtenduEau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#TourterelleMaillee"/>
+        <NamedIndividual IRI="#Granivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#TourterelleMaillee"/>
+        <NamedIndividual IRI="#Columbidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#TourterelleMaillee"/>
+        <NamedIndividual IRI="#ZoneSoudanienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#TourterelleMaillee"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#Varan"/>
+        <NamedIndividual IRI="#Carnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#Varan"/>
+        <NamedIndividual IRI="#Varanidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#Varan"/>
+        <NamedIndividual IRI="#ZoneSoudanoSahelienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Varan"/>
+        <NamedIndividual IRI="#EtenduEau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#Varan"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#crocodile_etroit"/>
+        <NamedIndividual IRI="#Carnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#crocodile_etroit"/>
+        <NamedIndividual IRI="#Crocodylidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#crocodile_etroit"/>
+        <NamedIndividual IRI="#ZoneSoudanienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#crocodile_etroit"/>
+        <NamedIndividual IRI="#EtenduEau"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#python_seba"/>
+        <NamedIndividual IRI="#Carnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#python_seba"/>
+        <NamedIndividual IRI="#ZoneSoudanoSahelienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#python_seba"/>
+        <NamedIndividual IRI="#Foret"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#singe_rouge"/>
+        <NamedIndividual IRI="#Omnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#singe_rouge"/>
+        <NamedIndividual IRI="#Cercopithecidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#singe_rouge"/>
+        <NamedIndividual IRI="#ZoneSoudanoSahelienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#singe_rouge"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#singe_vert"/>
+        <NamedIndividual IRI="#Omnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <NamedIndividual IRI="#singe_vert"/>
+        <NamedIndividual IRI="#Cercopithecidae"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#singe_vert"/>
+        <NamedIndividual IRI="#ZoneSoudanoSahelienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#singe_vert"/>
+        <NamedIndividual IRI="#Foret"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#singe_vert"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#aRegime"/>
+        <NamedIndividual IRI="#vipere_heurtante"/>
+        <NamedIndividual IRI="#Carnivore"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#setrouveA"/>
+        <NamedIndividual IRI="#vipere_heurtante"/>
+        <NamedIndividual IRI="#ZoneSoudanienne"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#vitDans"/>
+        <NamedIndividual IRI="#vipere_heurtante"/>
+        <NamedIndividual IRI="#Savane"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#AbeilleAfricaine"/>
+        <Literal>Apis mellifera scutellata</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#AbeilleAfricaine"/>
+        <Literal>Abeille africaine</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#AbeilleAfricaine"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#AbeilleAfricaine"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">12</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#AigleMartial"/>
+        <Literal>Polemaetus bellicosus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#AigleMartial"/>
+        <Literal>Aigle martial</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#AigleMartial"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">4.6</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#AigleMartial"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">87</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#AigleRavisseur"/>
+        <Literal>Aquila rapax</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#AigleRavisseur"/>
+        <Literal>Aigle ravisseur</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#AigleRavisseur"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2.25</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#AigleRavisseur"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">67</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#AlestesBaremoze"/>
+        <Literal>Alestes baremoze</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#AlestesBaremoze"/>
+        <Literal>Alestes</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#AlestesBaremoze"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.8</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#AlestesBaremoze"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">35</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Babouin"/>
+        <Literal>Papio anubis</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Babouin"/>
+        <Literal>Babouin</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Babouin"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">25</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Babouin"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">70</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#BlatteAmericaine"/>
+        <Literal>Periplaneta americana</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#BlatteAmericaine"/>
+        <Literal>Blatte américaine</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#BlatteAmericaine"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#BlatteAmericaine"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">50</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Bubale"/>
+        <Literal>Alcelaphus buselaphus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Bubale"/>
+        <Literal>Bubale</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Bubale"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">150</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Bubale"/>
+        <Literal>Herbivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Bubale"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">140</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Buffle"/>
+        <Literal>Syncerus caffer brachyceros</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Buffle"/>
+        <Literal>Buffle de savane d’Afrique de l’Ouest</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Buffle"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">700</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Buffle"/>
+        <Literal>Herbivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Buffle"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">170</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#BuffonKob"/>
+        <Literal>Kobus kob</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#BuffonKob"/>
+        <Literal>Cobe de Buffon</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#BuffonKob"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">90</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#BuffonKob"/>
+        <Literal>Herbivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#BuffonKob"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">120</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#CalaoABecRouge"/>
+        <Literal>Tockus erythrorhynchus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#CalaoABecRouge"/>
+        <Literal>Calao à bec rouge</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#CalaoABecRouge"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#CalaoABecRouge"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Cameleon"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.12</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Cameleon"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Cameleon"/>
+        <Literal>Chamaeleo</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Cameleon"/>
+        <Literal>Caméléon</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Capitaine"/>
+        <Literal>Lates niloticus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Capitaine"/>
+        <Literal>Capitaine</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Capitaine"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">50</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Capitaine"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">150</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#CharanconRicicole"/>
+        <Literal>Sitophilus oryzae</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#CharanconRicicole"/>
+        <Literal>Charançon rizicole</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#CharanconRicicole"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.002</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#CharanconRicicole"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#ChoucadorALongueQueueChanteuse"/>
+        <Literal>Lamprotornis caudatus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#ChoucadorALongueQueueChanteuse"/>
+        <Literal>Choucador à longue queue chanteuse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#ChoucadorALongueQueueChanteuse"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.12</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#ChoucadorALongueQueueChanteuse"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">36</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#CircaeteJeanLeBlanc"/>
+        <Literal>Circaetus gallicus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#CircaeteJeanLeBlanc"/>
+        <Literal>Circaète Jean-le-Blanc</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#CircaeteJeanLeBlanc"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#CircaeteJeanLeBlanc"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">66</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#CisticoleChanteuse"/>
+        <Literal>Cisticola cantans</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#CisticoleChanteuse"/>
+        <Literal>Cisticole chanteuse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#CisticoleChanteuse"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.011</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#CisticoleChanteuse"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">12</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Crapeau"/>
+        <Literal>Amietophrynus regularis</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Crapeau"/>
+        <Literal>Crapaud commun</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Crapeau"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Crapeau"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Crapeau"/>
+        <Literal>Insectivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Criquet"/>
+        <Literal>Schistocerca gregaria</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Criquet"/>
+        <Literal>Criquet pèlerin</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Criquet"/>
+        <Literal>Herbivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#CriquetPelerin"/>
+        <Literal>Schistocerca gregaria</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#CriquetPelerin"/>
+        <Literal>Criquet pèlerin</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#CriquetPelerin"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#CriquetPelerin"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">60</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomLocal"/>
+        <NamedIndividual IRI="#Damalisque"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Damalisque"/>
+        <Literal>Damaliscus lunatus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Damalisque"/>
+        <Literal>Damalisque</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Damalisque"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">150</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Damalisque"/>
+        <Literal>Herbivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Damalisque"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">120</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Elephant"/>
+        <Literal>Loxodonta africana</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Elephant"/>
+        <Literal>Éléphant d’Afrique</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Elephant"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">5000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Elephant"/>
+        <Literal>Herbivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Elephant"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">300</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#Foret"/>
+        <Literal>Il s&apos;agit des forets galeries rencontrées au BF, bande boisée dense le long des cours d’eau, sur sols argileux ou sablo-argileux.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#FourmiChampignon"/>
+        <Literal>Macrotermes bellicosus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#FourmiChampignon"/>
+        <Literal>Fourmi champignonniste</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#FourmiChampignon"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#FourmiChampignon"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">40</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#FourmiVolante"/>
+        <Literal>Dorylus wilverthi</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#FourmiVolante"/>
+        <Literal>Fourmi volante</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#FourmiVolante"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.8</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#FourmiVolante"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Gecko"/>
+        <Literal>Hemitheconyx caudicinctus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Gecko"/>
+        <Literal>Gecko à queue</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Gecko"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">13</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Girafe"/>
+        <Literal>Giraffa camelopardalis</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Girafe"/>
+        <Literal>Girafe</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Girafe"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">130</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Girafe"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">450</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Guepard"/>
+        <Literal>Acinonyx jubatus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Guepard"/>
+        <Literal>Guépard</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Guepard"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">60</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Guepard"/>
+        <Literal>Carnivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Guepard"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">200</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#GuepierEcarlate"/>
+        <Literal>Merops nubicus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#GuepierEcarlate"/>
+        <Literal>Guêpier écarlate</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#GuepierEcarlate"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.05</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#GuepierEcarlate"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#GymnarchusNiloticus"/>
+        <Literal>Gymnarchus niloticus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#GymnarchusNiloticus"/>
+        <Literal>Gymnarchus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#GymnarchusNiloticus"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#GymnarchusNiloticus"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">120</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#HeronCendre"/>
+        <Literal>Ardea cinerea</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#HeronCendre"/>
+        <Literal>Héron cendré</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#HeronCendre"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#HeronCendre"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">94</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#HeterotisNiloticus"/>
+        <Literal>Heterotis niloticus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#HeterotisNiloticus"/>
+        <Literal>Hétéotis</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#HeterotisNiloticus"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#HeterotisNiloticus"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">100</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Hippopotame"/>
+        <Literal>Hippopotamus amphibius</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Hippopotame"/>
+        <Literal>Hippopotame amphibie</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Hippopotame"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1500</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Hippopotame"/>
+        <Literal>Herbivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Hippopotame"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">350</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Hippotrague"/>
+        <Literal>Hippotragus equinus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Hippotrague"/>
+        <Literal>Hippotrague / Antilope cheval</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Hippotrague"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">250</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Hippotrague"/>
+        <Literal>Herbivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Hippotrague"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">160</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#HirondelleRustique"/>
+        <Literal>Hirundo rustica</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#HirondelleRustique"/>
+        <Literal>Hirondelle rustique</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#HirondelleRustique"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.02</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#HirondelleRustique"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.18</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Hoplobatrachus_occipitalis"/>
+        <Literal>Hoplobatrachus occipitalis</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Hoplobatrachus_occipitalis"/>
+        <Literal>Grenouille africaine</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Hoplobatrachus_occipitalis"/>
+        <Literal>Insectivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#HydrocynusForskahlii"/>
+        <Literal>Hydrocynus forskahlii</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#HydrocynusForskahlii"/>
+        <Literal>Poisson-tigre</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#HydrocynusForskahlii"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">6.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#HydrocynusForskahlii"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">100</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Hyene"/>
+        <Literal>Hyaena hyaena</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Hyene"/>
+        <Literal>Hyène</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Hyene"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">35</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Hyene"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">100</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#IbisSacre"/>
+        <Literal>Threskiornis aethiopicus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#IbisSacre"/>
+        <Literal>Ibis sacré</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#IbisSacre"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1.6</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#IbisSacre"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.77</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#JacanaAPoitrineDoree"/>
+        <Literal>Actophilornis africanus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#JacanaAPoitrineDoree"/>
+        <Literal>Jacana à poitrine dorée</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#JacanaAPoitrineDoree"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.135</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#JacanaAPoitrineDoree"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">27</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomLocal"/>
+        <NamedIndividual IRI="#Leopard"/>
+        <Literal>koglweogo</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Leopard"/>
+        <Literal>Panthera Pardus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Leopard"/>
+        <Literal>Leopard</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Leopard"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">60</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Leopard"/>
+        <Literal>Carnivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Leopard"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">180</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#LibelluleRouge"/>
+        <Literal>Crocothemis erythraea</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#LibelluleRouge"/>
+        <Literal>Libellule rouge</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#LibelluleRouge"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#LibelluleRouge"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">45</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomLocal"/>
+        <NamedIndividual IRI="#Lion"/>
+        <Literal>Gbagla</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Lion"/>
+        <Literal>Panthera leo</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Lion"/>
+        <Literal>Lion</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Lion"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">190</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Lion"/>
+        <Literal>Carnivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Lion"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">250</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Lycaon"/>
+        <Literal>Lycaon pictus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Lycaon"/>
+        <Literal>Chien sauvage</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Lycaon"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Lycaon"/>
+        <Literal>Carnivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Lycaon"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">100</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#ManteReligieuse"/>
+        <Literal>Sphodromantis lineola</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#ManteReligieuse"/>
+        <Literal>Mante religieuse</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#ManteReligieuse"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">3.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#ManteReligieuse"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">70</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#latitude"/>
+        <NamedIndividual IRI="#MareAuxHippopotames"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">11</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#longitude"/>
+        <NamedIndividual IRI="#MareAuxHippopotames"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#superficie"/>
+        <NamedIndividual IRI="#MareAuxHippopotames"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">19</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#MartinChasseur"/>
+        <Literal>Halcyon leucocephala</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#MartinChasseur"/>
+        <Literal>Martin-chasseur à tête grise</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#MartinChasseur"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.06</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#MartinChasseur"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.23</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Mecistops_cataphractus"/>
+        <Literal>Mecistops cataphractus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Mecistops_cataphractus"/>
+        <Literal>Crocodile à museau étroit</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Mecistops_cataphractus"/>
+        <Literal>Carnivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#MormyrusRume"/>
+        <Literal>Mormyrus rume</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#MormyrusRume"/>
+        <Literal>Mormyre</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#MormyrusRume"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#MormyrusRume"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">60</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#MoucheTseTse"/>
+        <Literal>Glossina morsitans</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#MoucheTseTse"/>
+        <Literal>Mouche tsé‑tsé</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#MoucheTseTse"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.02</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#MoucheTseTse"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">8</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Muscicapa_striata"/>
+        <Literal>Muscicapa striata</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Muscicapa_striata"/>
+        <Literal>Gobemouche gris</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Muscicapa_striata"/>
+        <Literal>Insectivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Mycteria_ibis"/>
+        <Literal>Mycteria ibis</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Mycteria_ibis"/>
+        <Literal>Tantale ibis</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Mycteria_ibis"/>
+        <Literal>Poissonivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#PapillonDanaide"/>
+        <Literal>Danaus chrysippus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#PapillonDanaide"/>
+        <Literal>Papillon Danaïde</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#PapillonDanaide"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#PapillonDanaide"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">35</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#PapillonPieride"/>
+        <Literal>Belenois aurota</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#PapillonPieride"/>
+        <Literal>Papillon piéride</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#PapillonPieride"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.35</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#PapillonPieride"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">40</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#latitude"/>
+        <NamedIndividual IRI="#ParcArly"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">12</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#longitude"/>
+        <NamedIndividual IRI="#ParcArly"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#superficie"/>
+        <NamedIndividual IRI="#ParcArly"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">760</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#latitude"/>
+        <NamedIndividual IRI="#ParcW"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">12</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#longitude"/>
+        <NamedIndividual IRI="#ParcW"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#superficie"/>
+        <NamedIndividual IRI="#ParcW"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2350</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Phacochere"/>
+        <Literal>Phacochoerus africanus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Phacochere"/>
+        <Literal>Phacochère</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Phacochere"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">100</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Phacochere"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">120</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Phrynobatrachus_francisci"/>
+        <Literal>Phrynobatrachus francisci</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Phrynobatrachus_francisci"/>
+        <Literal>Rainette de Francisco</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Phrynobatrachus_francisci"/>
+        <Literal>Insectivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Phrynomantis_microps"/>
+        <Literal>Phrynomantis microps</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Phrynomantis_microps"/>
+        <Literal>Rainette savane</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Phrynomantis_microps"/>
+        <Literal>Insectivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#PoissonChatAfricain"/>
+        <Literal>Clarias gariepinus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#PoissonChatAfricain"/>
+        <Literal>Poisson-chat africain</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#PoissonChatAfricain"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">8</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#PoissonChatAfricain"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">100</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#PorcEpic"/>
+        <Literal>Hystrix cristata</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#PorcEpic"/>
+        <Literal>Porc-épic</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#PorcEpic"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">13</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#PorcEpic"/>
+        <Literal>Herbivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#PorcEpic"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">70</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Pycnonotus_barbatus"/>
+        <Literal>Pycnonotus barbatus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Pycnonotus_barbatus"/>
+        <Literal>Bulbul des jardins</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Pycnonotus_barbatus"/>
+        <Literal>Omnivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Python_royal"/>
+        <Literal>Python regius</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Python_royal"/>
+        <Literal>Python royal</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#regimeAlimentaire"/>
+        <NamedIndividual IRI="#Python_royal"/>
+        <Literal>Carnivore</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Rat"/>
+        <Literal>Rattus rattus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Rat"/>
+        <Literal>Rat</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Rat"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Rat"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">20</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#SauterelleSabulicole"/>
+        <Literal>Zonocerus variegatus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#SauterelleSabulicole"/>
+        <Literal>Sauterelle sabulicole</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#SauterelleSabulicole"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2.2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#SauterelleSabulicole"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">60</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#Savane"/>
+        <Literal>Regroupe les savanes boisées (Vaste étendue d’herbes hautes (jusqu’à 3 m), parsemée d’arbres et d’arbustes) et les savanes arbustives (Formation herbeuse avec arbustes dispersés, souvent liée à la pression pastorale ou agricole)</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#SynodontisSchall"/>
+        <Literal>Synodontis schall</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#SynodontisSchall"/>
+        <Literal>Synodontis</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#SynodontisSchall"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1.2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#SynodontisSchall"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">40</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#TermiteReine"/>
+        <Literal>Macrotermes bellicosus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#TermiteReine"/>
+        <Literal>Termite (Reine)</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#TermiteReine"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#TermiteReine"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">40</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#TilapiaDuNil"/>
+        <Literal>Oreochromis niloticus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#TilapiaDuNil"/>
+        <Literal>Tilapia du Nil</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#TilapiaDuNil"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#TilapiaDuNil"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#TilapiaZillii"/>
+        <Literal>Coptodon zillii</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#TilapiaZillii"/>
+        <Literal>Tilapia zillii</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#TilapiaZillii"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#TilapiaZillii"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">25</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#TourterelleMaillee"/>
+        <Literal>Spilopelia senegalensis</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#TourterelleMaillee"/>
+        <Literal>Tourterelle maillée</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#TourterelleMaillee"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.11</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#TourterelleMaillee"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">27</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#Varan"/>
+        <Literal>Varanus exanthematicus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#Varan"/>
+        <Literal>Varan</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#Varan"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#Varan"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">150</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#crocodile_etroit"/>
+        <Literal>Mecistops cataphractus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#crocodile_etroit"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#crocodile_etroit"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">200</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#crocodile_etroit"/>
+        <Literal>Crocodile à museau mince</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#python_seba"/>
+        <Literal>Python sebae</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#python_seba"/>
+        <Literal>Python de Seba</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#python_seba"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#python_seba"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomLocal"/>
+        <NamedIndividual IRI="#singe_rouge"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomLocal"/>
+        <NamedIndividual IRI="#singe_rouge"/>
+        <Literal>Wandou bodé</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#singe_rouge"/>
+        <Literal>Erythrocebus patas</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#singe_rouge"/>
+        <Literal>Singe rouge</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#singe_rouge"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#taille"/>
+        <NamedIndividual IRI="#singe_rouge"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomLocal"/>
+        <NamedIndividual IRI="#singe_vert"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomLocal"/>
+        <NamedIndividual IRI="#singe_vert"/>
+        <Literal>Wandou balé</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#singe_vert"/>
+        <Literal>Chlorocebus sabaeus</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#singe_vert"/>
+        <Literal>Singe vert</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#poids"/>
+        <NamedIndividual IRI="#singe_vert"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#description"/>
+        <NamedIndividual IRI="#steppe"/>
+        <Literal>Zone semi-aride au nord du pays, dominée par des herbes courtes et quelques arbustes.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#vipere_heurtante"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nomScientifique"/>
+        <NamedIndividual IRI="#vipere_heurtante"/>
+        <Literal>Echis leucogaster</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom_commun"/>
+        <NamedIndividual IRI="#vipere_heurtante"/>
+        <Literal>Vipère heurtante</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#aRegime"/>
+        <Class IRI="#Animal"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <Class IRI="#Animal"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#setrouveA"/>
+        <Class IRI="#Animal"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#vitDans"/>
+        <Class IRI="#Animal"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#aRegime"/>
+        <Class IRI="#RegimeAlimentaire"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#appartientAFamille"/>
+        <Class IRI="#Famille"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#setrouveA"/>
+        <Class IRI="#AireProtegee"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#setrouveA"/>
+        <Class IRI="#LocaliteGeo"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#setrouveA"/>
+        <Class IRI="#ZoneEcologique"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#vitDans"/>
+        <Class IRI="#Habitat"/>
+    </ObjectPropertyRange>
+
+    
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

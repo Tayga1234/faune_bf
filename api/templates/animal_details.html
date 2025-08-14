@@ -1,0 +1,171 @@
+{% extends 'base.html' %}
+<br> <br>
+{% block content %}
+<div class="container mt-4">
+
+    {% if error %}
+        <div class="alert alert-danger">{{ error }}</div>
+    {% elif animal %}
+    <div class="row g-5">
+<br> <br>
+        <!-- Colonne de Gauche: Icône et Nom -->
+        <div class="col-lg-4">
+            <div class="card shadow-sm text-center p-4">
+                <!-- Vous pouvez remplacer cette icône par une image si vous en avez -->
+                <i class="fas fa-paw fa-8x text-secondary mx-auto mb-3"></i>
+                <h2 class="card-title">{{ animal.name|default:"Nom non disponible" }}</h2>
+                <p class="lead text-muted">{{ animal.type|default:"Type non spécifié" }}</p>
+            </div>
+        </div>
+
+        <!-- Colonne de Droite: Informations Détaillées -->
+        <div class="col-lg-8">
+            <!-- Informations de base -->
+            <div class="card shadow-sm mb-4">
+                <div class="card-header bg-light"><h4 class="mb-0">Informations de base</h4></div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <p><strong>Nom commun:</strong> {{ animal.properties.nom_commun|default:"N/A" }}</p>
+                            <p><strong>Nom scientifique:</strong> {{ animal.properties.nom_scientifique|default:"N/A" }}</p>
+                            <p><strong>Nom local:</strong> {{ animal.properties.nom_local|default:"N/A" }}</p>
+                        </div>
+                        <div class="col-md-6">
+                            <p><strong>Taille:</strong> {{ animal.properties.taille|default:"N/A" }}</p>
+                            <p><strong>Poids:</strong> {{ animal.properties.poids|default:"N/A" }}</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Description -->
+            {% if animal.properties.description %}
+            <div class="card shadow-sm mb-4">
+                <div class="card-header"><h3 class="mb-0">Description</h3></div>
+                <div class="card-body">
+                    <p>{{ animal.properties.description }}</p>
+                </div>
+            </div>
+            {% endif %}
+        </div>
+        
+            <!-- Relations -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-header"><h3 class="mb-0">Relations</h3></div>
+
+            {% if animal.relations.famille %}
+            <div class="card-body border-bottom">
+                <h4>Famille</h4>
+                <div class="row">
+                    {% for rel in animal.relations.famille %}
+                        <div class="col-md-4 mb-2">
+                            <div class="list-group-item">
+                                <strong>{{ rel.nom|default:"-" }}</strong>
+                                {% if rel.nomLocal %} ({{ rel.nomLocal }}){% endif %}
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            {% if animal.relations.habitat %}
+            <div class="card-body border-bottom">
+                <h4>Habitat</h4>
+                <div class="row">
+                    {% for rel in animal.relations.habitat %}
+                        <div class="col-md-4 mb-2">
+                            <div class="list-group-item">
+                                <strong>{{ rel.nom|default:"-" }}</strong>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            {% if animal.relations.regime %}
+            <div class="card-body border-bottom">
+                <h4>Régime alimentaire</h4>
+                <div class="row">
+                    {% for rel in animal.relations.regime %}
+                        <div class="col-md-4 mb-2">
+                            <div class="list-group-item">
+                                <strong>{{ rel.nom|default:"-" }}</strong>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            {% if animal.relations.localite %}
+            <div class="card-body border-bottom">
+                <h4>Localité</h4>
+                <div class="row">
+                    {% for rel in animal.relations.localite %}
+                        <div class="col-md-4 mb-2">
+                            <div class="list-group-item">
+                                <strong>{{ rel.nom|default:"-" }}</strong>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            {% if animal.relations.zone %}
+            <div class="card-body border-bottom">
+                <h4>Zone écologique</h4>
+                <div class="row">
+                    {% for rel in animal.relations.zone %}
+                        <div class="col-md-4 mb-2">
+                            <div class="list-group-item">
+                                <strong>{{ rel.nom|default:"-" }}</strong>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            {% if animal.relations.aire %}
+            <div class="card-body">
+                <h4>Aire protégée</h4>
+                <div class="row">
+                    {% for rel in animal.relations.aire %}
+                        <div class="col-md-4 mb-2">
+                            <div class="list-group-item">
+                                <strong>{{ rel.nom|default:"-" }}</strong>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+        </div>
+
+
+        <!-- Propriétés additionnelles -->
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header"><h3 class="mb-0">Propriétés additionnelles</h3></div>
+                <div class="card-body">
+                    <ul class="list-group list-group-flush">
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% else %}
+        <div class="alert alert-info">Aucune information sur l'animal à afficher.</div>
+    {% endif %}
+</div>
+<!-- BLOC DE DEBUGAGE TEMPORAIRE -->
+<div class="alert alert-secondary">
+    <h4>Contenu de la variable de l'espece :</h4>
+    <pre style="white-space: pre-wrap; word-wrap: break-word;">{{ animal }}</pre>
+</div>
+<!-- FIN BLOC DE DEBUGAGE -->
+{% endblock %}

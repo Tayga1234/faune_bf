@@ -1,0 +1,355 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <div class="row">
+        <div class="col-12">
+            <h1 class="text-center mb-5">À propos du Projet Ontologie de la Faune du Burkina Faso</h1>
+        </div>
+    </div>
+
+    <div class="row mb-5">
+        <div class="col-md-8 offset-md-2">
+            <div class="about-card">
+                <div class="card-body">
+                    <h5 class="card-title">Présentation du Projet</h5>
+                    <p class="card-text">
+                        Ce projet est une application web sémantique développée dans le cadre du cours de Web Sémantique à l'Université de Ouagadougou. 
+                        Il s'agit d'une ontologie complète de la faune du Burkina Faso, utilisant les technologies modernes du Web Sémantique.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mb-5">
+        <div class="col-md-6">
+            <div class="about-card">
+                <div class="card-body">
+                    <h5 class="card-title">Équipe du Projet</h5>
+                    <div class="team-member">
+                        <div class="team-info">
+                            <h6>KOROGO W. A. Gaetan</h6>
+                            <p>Étudiant en Master Informatique</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-info">
+                            <h6>COULIBALY Dieudonné</h6>
+                            <p>Étudiant en Master Informatique</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-info">
+                            <h6>BAYALA Y. Allan Lionel</h6>
+                            <p>Étudiant en Master Informatique</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-info">
+                            <h6>KAGANBEGA Boukary</h6>
+                            <p>Étudiant en Master Informatique</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-info">
+                            <h6>PILABRE T. Juvenal</h6>
+                            <p>Étudiant en Master Informatique</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-info">
+                            <h6>KABORE Vincenta</h6>
+                            <p>Étudiant en Master Informatique</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="about-card">
+                <div class="card-body">
+                    <h5 class="card-title">Objectifs du Projet</h5>
+                    <ul class="about-list-group">
+                        <li>
+                            <i class="fas fa-check"></i>
+                            Créer une base de données structurée de la faune burkinabè
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            Appliquer les concepts du Web Sémantique
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            Faciliter l'étude et la recherche sur la faune du Burkina Faso
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            Démontrer l'utilisation de l'ontologie OWL avec Neo4j
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mb-5">
+        <div class="col-md-6">
+            <div class="about-card">
+                <div class="card-body">
+                    <h5 class="card-title">Architecture Technique</h5>
+                    <div class="tech-stack">
+                        <div class="tech-item">
+                            <i class="fas fa-code"></i>
+                            <span>Backend: Django 3.x</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-database"></i>
+                            <span>Base de données: Neo4j</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-file-code"></i>
+                            <span>Ontologie: OWL</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-paint-brush"></i>
+                            <span>Frontend: Bootstrap 5</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-network-wired"></i>
+                            <span>Visualisation: Sigma.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="about-card">
+                <div class="card-body">
+                    <h5 class="card-title">Fonctionnalités Principales</h5>
+                    <ul class="about-list-group">
+                        <li>
+                            <i class="fas fa-search"></i>
+                            Recherche avancée d'animaux
+                        </li>
+                        <li>
+                            <i class="fas fa-sitemap"></i>
+                            Visualisation des relations entre types
+                        </li>
+                        <li>
+                            <i class="fas fa-info-circle"></i>
+                            Informations détaillées sur chaque animal
+                        </li>
+                        <li>
+                            <i class="fas fa-chart-network"></i>
+                            Graphes interactifs des relations
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="description-section">
+        <h5>Description Technique</h5>
+        <p>
+            L'application utilise une ontologie OWL pour structurer les données de la faune burkinabè. 
+            Les données sont stockées dans Neo4j, un graphe de données qui permet de représenter efficacement 
+            les relations complexes entre les différents types d'animaux. L'interface utilisateur est développée 
+            avec Django et Bootstrap 5, offrant une expérience utilisateur moderne et responsive.
+        </p>
+        <p>
+            La visualisation des relations est assurée par Sigma.js, une bibliothèque JavaScript spécialisée 
+            dans la visualisation de graphes. Cette approche permet de présenter les données de manière 
+            interactive et intuitive, facilitant ainsi la compréhension des relations entre les différents 
+            éléments de l'ontologie.
+        </p>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+    :root {
+        --primary-color: #2C3E50;
+        --secondary-color: #3498DB;
+        --accent-color: #E74C3C;
+        --text-color: #333;
+        --light-bg: #f8f9fa;
+    }
+
+    .about-section {
+        padding: 4rem 0;
+        background: linear-gradient(135deg, var(--light-bg) 0%, #ffffff 100%);
+    }
+
+    .about-section h1 {
+        font-size: 3rem;
+        color: var(--primary-color);
+        font-weight: 800;
+        margin-bottom: 10rem;
+    }
+
+    .about-card {
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        overflow: hidden;
+    }
+
+    .about-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    }
+
+    .about-card .card-body {
+        padding: 2.5rem;
+    }
+
+    .about-card .card-title {
+        color: var(--primary-color);
+        font-weight: 600;
+        margin-bottom: 1.5rem;
+    }
+
+    .about-card .card-text {
+        color: var(--text-color);
+        line-height: 1.8;
+        font-size: 1.1rem;
+    }
+
+    .about-list-group {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .about-list-group li {
+        padding: 1.2rem;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        transition: background-color 0.3s ease;
+    
+    }
+    .about-list-group li:hover {
+        background-color: rgba(44, 62, 80, 0.05);
+    }
+
+    .about-list-group li:last-child {
+        border-bottom: none;
+    }
+
+    .about-list-group i {
+        color: var(--secondary-color);
+        margin-right: 1rem;
+        font-size: 1.2rem;
+    }
+
+    .team-member {
+        display: flex;
+        align-items: center;
+        padding: 1.5rem;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    .team-member:last-child {
+        border-bottom: none;
+    }
+
+    .team-member img {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        margin-right: 1.5rem;
+        border: 3px solid var(--primary-color);
+    }
+
+    .team-member h6 {
+        margin: 0;
+        color: var(--primary-color);
+        font-weight: 600;
+    }
+
+    .team-member p {
+        margin: 0.5rem 0 0;
+        color: var(--text-color);
+        font-size: 0.9rem;
+    }
+
+    .tech-stack {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        padding: 1.5rem;
+    }
+
+    .tech-item {
+        background: var(--light-bg);
+        padding: 1rem;
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        transition: transform 0.3s ease;
+    }
+
+    .tech-item:hover {
+        transform: translateY(-3px);
+    }
+
+    .tech-item i {
+        color: var(--secondary-color);
+        font-size: 1.2rem;
+    }
+
+    .tech-item span {
+        font-weight: 500;
+        color: var(--text-color);
+    }
+
+    .description-section {
+        background: white;
+        border-radius: 20px;
+        padding: 3rem;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        margin-top: 3rem;
+    }
+
+    .description-section h5 {
+        color: var(--primary-color);
+        font-weight: 600;
+        margin-bottom: 1.5rem;
+    }
+
+    .description-section p {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        color: var(--text-color);
+        margin-bottom: 1.5rem;
+    }
+
+    .description-section p:last-child {
+        margin-bottom: 0;
+    }
+
+    @media (max-width: 768px) {
+        .about-section h1 {
+            font-size: 2rem;
+        }
+
+        .about-card {
+            margin-bottom: 2rem;
+        }
+
+        .tech-stack {
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .description-section {
+            padding: 2rem;
+        }
+    }
+</style>
+{% endblock %}

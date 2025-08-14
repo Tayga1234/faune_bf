@@ -1,0 +1,357 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-12">
+            <div class="card shadow-sm mb-4">
+                <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+                    <h2 class="h5 mb-0">Visualisation du graphe</h2>
+                    <div>
+                        <button id="fit-view" class="btn btn-sm btn-light me-2">Ajuster la vue</button>
+                        <button id="toggle-physics" class="btn btn-sm btn-light">Désactiver la physique</button>
+                    </div>
+                </div>
+                <div class="card-body">
+                    {% if error %}
+                        <div class="alert alert-danger">{{ error }}</div>
+                    {% else %}
+                        <!-- Filtres -->
+                        <div class="row mb-4">
+                            <div class="col-md-4">
+                                <label for="type-filter" class="form-label">Filtrer par type :</label>
+                                <select id="type-filter" class="form-select" multiple>
+                                    {% for type in node_types %}
+                                        <option value="{{ type }}" selected>{{ type }}</option>
+                                    {% endfor %}
+                                </select>
+                            </div>
+                            <div class="col-md-4">
+                                <label for="relation-filter" class="form-label">Filtrer par relation :</label>
+                                <select id="relation-filter" class="form-select" multiple>
+                                    <!-- Les options seront ajoutées dynamiquement -->
+                                </select>
+                            </div>
+                            <div class="col-md-4 d-flex align-items-end">
+                                <button id="apply-filters" class="btn btn-primary w-100">Appliquer les filtres</button>
+                            </div>
+                        </div>
+
+                        <!-- Graphique -->
+                        <div id="network" style="height: 700px; border: 1px solid #eee; border-radius: 4px;"></div>
+                        
+                        <!-- Légende -->
+                        <div class="mt-3">
+                            <h5>Légende :</h5>
+                            <div class="d-flex flex-wrap gap-4">
+                                {% for type in node_types %}
+                                <div class="d-flex align-items-center">
+                                    <span class="legend-color" style="background-color: ; width: 16px; height: 16px; display: inline-block; margin-right: 5px; border: 1px solid #ddd;"></span>
+                                    <span>{{ type }}</span>
+                                </div>
+                                {% endfor %}
+                            </div>
+                        </div>
+                        
+                        <!-- Détails du nœud sélectionné -->
+                        <div id="node-details" class="mt-4 card d-none">
+                            <div class="card-header bg-light">
+                                <h5 class="mb-0">Détails</h5>
+                            </div>
+                            <div class="card-body">
+                                <h4 id="node-title" class="card-title"></h4>
+                                <div id="node-properties" class="mt-3"></div>
+                            </div>
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+    #network {
+        width: 100%;
+        height: 700px;
+        border: 1px solid #eee;
+        border-radius: 4px;
+    }
+    .vis-tooltip {
+        max-width: 300px;
+        word-wrap: break-word;
+    }
+    .node-detail {
+        margin-bottom: 5px;
+    }
+    .node-detail-label {
+        font-weight: bold;
+        margin-right: 5px;
+    }
+</style>
+{% endblock %}
+
+{% block extra_js %}
+<!-- Inclure vis-network -->
+<script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Données des nœuds et relations
+    const nodes = new vis.DataSet([
+        {% for node in nodes %}
+        {
+            id: {{ node.id }},
+            label: '{{ node.nom|escapejs }}',
+            title: '{{ node.nom|escapejs }}',
+            group: '{{ node.type }}',
+            nom: '{{ node.nom|escapejs }}',
+            type: '{{ node.type|escapejs }}',
+            nom_scientifique: '{{ node.nom_scientifique|escapejs }}',
+            description: '{{ node.description|escapejs }}',
+            color: getColorForType('{{ node.type|escapejs }}'),
+            font: { color: '#ffffff' },
+            borderWidth: 1,
+            borderWidthSelected: 2,
+            shape: 'dot',
+            size: 15,
+        },
+        {% endfor %}
+    ]);
+
+    // Données des relations
+    const edges = new vis.DataSet([
+        {% for rel in relations %}
+        {
+            from: {{ rel.source }},
+            to: {{ rel.target }},
+            label: '{{ rel.relation|escapejs }}',
+            title: '{{ rel.relation|escapejs }}',
+            color: getColorForRelation('{{ rel.relation|escapejs }}'),
+            arrows: 'to',
+            smooth: {
+                type: 'curvedCW',
+                roundness: 0.2
+            }
+        },
+        {% endfor %}
+    ]);
+
+    // Configuration du réseau
+    const container = document.getElementById('network');
+    const data = {
+        nodes: nodes,
+        edges: edges
+    };
+
+    const options = {
+        nodes: {
+            shape: 'dot',
+            size: 16,
+            font: {
+                size: 12,
+                color: '#000000'
+            },
+            borderWidth: 2
+        },
+        edges: {
+            width: 2,
+            selectionWidth: 2.5,
+            font: {
+                size: 10,
+                align: 'middle',
+                strokeWidth: 0,
+                strokeColor: '#ffffff',
+                color: '#000000'
+            },
+            smooth: {
+                type: 'curvedCW',
+                roundness: 0.2
+            },
+            arrows: {
+                to: {
+                    enabled: true,
+                    scaleFactor: 0.5
+                }
+            },
+            color: {
+                color: '#97C2FC',
+                highlight: '#FFA500',
+                hover: '#FFA500',
+                inherit: false
+            },
+            selectionWidth: 1.5
+        },
+        physics: {
+            enabled: true,
+            barnesHut: {
+                gravitationalConstant: -2000,
+                centralGravity: 0.3,
+                springLength: 95,
+                springConstant: 0.04,
+                damping: 0.09,
+                avoidOverlap: 0.1
+            },
+            stabilization: {
+                enabled: true,
+                iterations: 1000,
+                updateInterval: 100
+            }
+        },
+        interaction: {
+            hover: true,
+            tooltipDelay: 200,
+            hideEdgesOnDrag: true,
+            multiselect: true,
+            navigationButtons: true,
+            keyboard: true
+        },
+        layout: {
+            improvedLayout: true
+        },
+        groups: {
+            {% for type in node_types %}
+            '{{ type }}': {
+                color: getColorForType('{{ type }}'),
+                font: { color: '#ffffff' }
+            },
+            {% endfor %}
+        }
+    };
+
+    // Initialisation du réseau
+    const network = new vis.Network(container, data, options);
+
+    // Gestion des événements
+    network.on('selectNode', function(params) {
+        if (params.nodes.length === 1) {
+            const nodeId = params.nodes[0];
+            const node = nodes.get(nodeId);
+            showNodeDetails(node);
+        }
+    });
+
+    network.on('deselectNode', function() {
+        document.getElementById('node-details').classList.add('d-none');
+    });
+
+    // Ajuster la vue
+    document.getElementById('fit-view').addEventListener('click', function() {
+        network.fit({
+            animation: {
+                duration: 1000,
+                easingFunction: 'easeInOutQuad'
+            }
+        });
+    });
+
+    // Activer/désactiver la physique
+    let physicsEnabled = true;
+    document.getElementById('toggle-physics').addEventListener('click', function() {
+        physicsEnabled = !physicsEnabled;
+        network.setOptions({ physics: physicsEnabled });
+        this.textContent = physicsEnabled ? 'Désactiver la physique' : 'Activer la physique';
+    });
+
+    // Afficher les détails d'un nœud
+    function showNodeDetails(node) {
+        const detailsDiv = document.getElementById('node-details');
+        const titleDiv = document.getElementById('node-title');
+        const propsDiv = document.getElementById('node-properties');
+        
+        titleDiv.textContent = node.label;
+        propsDiv.innerHTML = '';
+        
+        // Ajouter les propriétés
+        const properties = [
+            { label: 'Type', value: node.type },
+            { label: 'Nom scientifique', value: node.nom_scientifique },
+            { label: 'Description', value: node.description }
+        ];
+        
+        properties.forEach(prop => {
+            if (prop.value) {
+                const propDiv = document.createElement('div');
+                propDiv.className = 'node-detail';
+                propDiv.innerHTML = `
+                    <span class="node-detail-label">${prop.label}:</span>
+                    <span>${prop.value}</span>
+                `;
+                propsDiv.appendChild(propDiv);
+            }
+        });
+        
+        detailsDiv.classList.remove('d-none');
+    }
+
+    // Fonction utilitaire pour obtenir une couleur en fonction du type
+    function getColorForType(type) {
+        const colors = {
+            'Animal': '#4CAF50',
+            'Type': '#2196F3',
+            'Famille': '#9C27B0',
+            'Habitat': '#FF9800',
+            'ZoneEcologique': '#009688',
+            'AireProtegee': '#E91E63',
+            'LocaliteGeo': '#795548',
+            'RegimeAlimentaire': '#607D8B'
+        };
+        return colors[type] || '#666666';
+    }
+
+    // Fonction utilitaire pour obtenir une couleur en fonction du type de relation
+    function getColorForRelation(relation) {
+        const colors = {
+            'EST_DE_TYPE': '#4CAF50',
+            'APPARTIENT_A': '#9C27B0',
+            'VIT_DANS': '#FF9800',
+            'SE_TROUVE_DANS': '#795548',
+            'A_POUR_REGIME': '#607D8B',
+            'EST_PROTEGE_DANS': '#E91E63'
+        };
+        return colors[relation] || '#97C2FC';
+    }
+
+    // Initialisation des filtres
+    const typeFilter = document.getElementById('type-filter');
+    const relationFilter = document.getElementById('relation-filter');
+    const applyFiltersBtn = document.getElementById('apply-filters');
+
+    // Récupérer les types de relations uniques
+    const relationTypes = [...new Set([{% for rel in relations %}'{{ rel.relation|escapejs }}',{% endfor %}])];
+    
+    // Ajouter les options de filtre de relation
+    relationTypes.forEach(relType => {
+        const option = document.createElement('option');
+        option.value = relType;
+        option.textContent = relType;
+        option.selected = true;
+        relationFilter.appendChild(option);
+    });
+
+    // Appliquer les filtres
+    applyFiltersBtn.addEventListener('click', function() {
+        const selectedTypes = Array.from(typeFilter.selectedOptions).map(opt => opt.value);
+        const selectedRelations = Array.from(relationFilter.selectedOptions).map(opt => opt.value);
+        
+        // Filtrer les nœuds
+        const filteredNodes = nodes.get({
+            filter: node => selectedTypes.includes(node.type)
+        });
+        
+        // Filtrer les arêtes
+        const filteredEdges = edges.get({
+            filter: edge => selectedRelations.includes(edge.label)
+        });
+        
+        // Mettre à jour le réseau
+        network.setData({
+            nodes: filteredNodes,
+            edges: filteredEdges
+        });
+    });
+});
+</script>
+{% endblock %}

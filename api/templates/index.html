@@ -1,0 +1,281 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+
+{% endblock %}
+
+{% block content %}
+<div class="container">
+    <!-- Section héro -->
+    <div class="hero-section text-center mb-5">
+        <h1 class="display-4 fw-bold">Bienvenue dans l'Ontologie de la Faune du Burkina Faso</h1>
+        <p class="lead">Une base de données interactive et complète des animaux du Burkina Faso</p>
+    </div>
+
+
+    <!-- Section Découverte -->
+<div class="row g-4 mb-5">
+    <div class="col-12 text-center mb-4">
+        <h2 class="display-5 fw-bold">Découvrez la richesse de la faune</h2>
+        <p class="lead text-muted">Une plateforme dédiée à l'étude et à la préservation de la biodiversité</p>
+    </div>
+
+    <div class="col-md-6">
+        <div class="p-4 bg-light rounded-3 h-100">
+            <div class="d-flex align-items-center mb-3">
+                <i class="fas fa-book-open fa-2x text-primary me-3"></i>
+                <h3 class="h4 mb-0">Notre Mission</h3>
+            </div>
+            <p class="mb-0">
+                Notre plateforme a pour objectif de centraliser et de rendre accessible les connaissances sur la faune du Burkina Faso. 
+                À travers une interface intuitive, explorez les différentes espèces, leurs caractéristiques et leurs écosystèmes.
+            </p>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="p-4 bg-light rounded-3 h-100">
+            <div class="d-flex align-items-center mb-3">
+                <i class="fas fa-lightbulb fa-2x text-warning me-3"></i>
+                <h3 class="h4 mb-0">Pourquoi nous rejoindre ?</h3>
+            </div>
+            <ul class="list-unstyled mb-0">
+                <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Accès à une base de données complète</li>
+                <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Outils d'analyse et de visualisation</li>
+                <li><i class="fas fa-check text-success me-2"></i> Mise à jour régulière des données</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Section Appel à l'action -->
+<div class="text-center py-5 mb-5 bg-primary bg-opacity-10 rounded-4">
+    <h3 class="h2 fw-bold mb-3">Prêt à explorer ?</h3>
+    <p class="lead mb-4">Commencez votre découverte de la faune burkinabé dès maintenant</p>
+    <div class="d-flex gap-3 justify-content-center">
+        <a href="{% url 'animals' %}" class="btn btn-primary btn-lg px-4">
+            <i class="fas fa-paw me-2"></i>Voir les animaux
+        </a>
+        <a href="{% url 'about' %}" class="btn btn-outline-primary btn-lg px-4">
+            En savoir plus
+        </a>
+    </div>
+</div>
+
+ 
+
+    <!-- Section recherche -->
+    <div class="search-section">
+        <h3 class="mb-4">Recherche rapide</h3>
+        <div class="input-group">
+            <input type="text" class="form-control" id="quickSearch" placeholder="Rechercher un animal...">
+            <button class="btn btn-primary" type="button" id="searchBtn">
+                <i class="fas fa-search me-2"></i>Rechercher
+            </button>
+        </div>
+    </div>
+</div>
+<style>
+    :root {
+        --primary-color: #2C3E50;
+        --secondary-color: #0d6efd;
+        --accent-color: #E74C3C;
+        --text-color: #333;
+        --light-bg: #f8f9fa;
+    }
+
+    .hero-section {
+        background: linear-gradient(135deg, #f5f7fa 0%, #e4e5e9 100%);
+        padding: 80px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 3.5rem;
+        font-weight: 700;
+        color: var(--primary-color);
+        margin-bottom: 2rem;
+    }
+
+    .hero-section p {
+        font-size: 1.2rem;
+        color: var(--text-color);
+        opacity: 0.9;
+    }
+
+    .feature-card {
+        background: white;
+        border-radius: 15px;
+        padding: 30px;
+        margin-bottom: 30px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        transition: transform 0.3s ease;
+    }
+
+    .feature-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .feature-icon {
+        font-size: 2.5rem;
+        color: var(--secondary-color);
+        margin-bottom: 20px;
+    }
+
+    .stat-card {
+        background: white;
+        border-radius: 15px;
+        padding: 30px;
+        text-align: center;
+        margin-bottom: 30px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .stat-card h2 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: var(--primary-color);
+        margin: 10px 0;
+    }
+
+    .stat-card p {
+        color: var(--text-color);
+        opacity: 0.7;
+    }
+
+    .search-section {
+        background: white;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        margin-top: 30px;
+    }
+
+    .search-section .form-control {
+        height: 50px;
+        border-radius: 25px 0 0 25px;
+        padding: 0 20px;
+        border: 2px solid #e9ecef;
+    }
+
+    .search-section .btn-primary {
+        height: 50px;
+        border-radius: 0 25px 25px 0;
+        background: var(--primary-color);
+        border: none;
+        padding: 0 30px;
+        font-weight: 600;
+    }
+
+    .btn-primary:hover {
+        background: var(--secondary-color);
+    }
+
+    .feature-link {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 30px;
+        background: var(--primary-color);
+        color: white !important;
+        text-decoration: none;
+        border-radius: 25px;
+        font-weight: 600;
+        transition: transform 0.3s ease;
+    }
+
+    .feature-link:hover {
+        transform: translateY(-2px);
+        background: var(--secondary-color);
+    }
+
+    @media (max-width: 768px) {
+        .hero-section h1 {
+            font-size: 2.5rem;
+        }
+
+        .stat-card h2 {
+            font-size: 2rem;
+        }
+
+        .feature-card {
+            padding: 20px;
+        }
+    }
+</style>
+{% block extra_js %}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Effet de fade-in pour les cartes
+    const cards = document.querySelectorAll('.feature-card, .stat-card');
+    cards.forEach(card => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(20px)';
+        setTimeout(() => {
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+            card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+        }, 100);
+    });
+
+    // Charger les statistiques
+    fetch('/api/stats/')
+    .then(response => response.json())
+    .then(data => {
+        if (data.status === 'success') {
+            document.getElementById('animalCount').textContent = data.data.animals;
+            document.getElementById('typeCount').textContent = data.data.types;
+            document.getElementById('relationCount').textContent = data.data.relations;
+        }
+    });
+
+// Gérer la recherche rapide
+document.getElementById('searchBtn').addEventListener('click', function() {
+    const searchTerm = document.getElementById('quickSearch').value.trim();
+    if (searchTerm) {
+        window.location.href = `/animaux/?search=${encodeURIComponent(searchTerm)}`;
+    }
+});
+
+// Gérer la recherche par touche Entrée
+document.getElementById('quickSearch').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') {
+        document.getElementById('searchBtn').click();
+    }
+});
+
+// Animation des statistiques
+const animateNumber = (element, start, end, duration) => {
+    let range = end - start;
+    let current = start;
+    let increment = end > start ? 1 : -1;
+    let stepTime = Math.abs(Math.floor(duration / range));
+    
+    let timer = setInterval(() => {
+        current += increment;
+        element.textContent = current;
+        if (current == end) {
+            clearInterval(timer);
+        }
+    }, stepTime);
+};
+
+// Appliquer l'animation aux statistiques
+const stats = document.querySelectorAll('.stat-card h2');
+stats.forEach(stat => {
+    const count = parseInt(stat.textContent);
+    animateNumber(stat, 0, count, 2000);
+});
+
+// Effet de survol sur les icônes
+const icons = document.querySelectorAll('.feature-icon');
+icons.forEach(icon => {
+    icon.addEventListener('mouseenter', () => {
+        icon.style.transform = 'scale(1.1)';
+    });
+    icon.addEventListener('mouseleave', () => {
+        icon.style.transform = 'scale(1)';
+    });
+});
+});
+</script>
+{% endblock %}
+{% endblock %}
